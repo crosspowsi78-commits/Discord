@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "dctag",
+  "version": "${version}",
+  "name": "Discord Tag",
+  "description": "Ikonka i nick Discord nad Twoim nickiem.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.dctag.DcTagClient"] },
+  "mixins": ["dctag.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
